@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>ЭкзаменИИ — Админ</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+  <header><h1>🎓 ЭкзаменИИ · Админ</h1></header>
+  <main>
+    <h2>⚙️ Панель администратора (FR-9)</h2>
+    <div class="card">
+      <h3>Добавить предмет</h3>
+      <form id="addSubjectForm">
+        <div class="form-group">
+          <label>Название</label>
+          <input type="text" id="newSubjectName" required>
+        </div>
+        <div class="form-group">
+          <label>Темы (через запятую)</label>
+          <input type="text" id="newSubjectTopics" required>
+        </div>
+        <button type="submit" class="btn">Добавить</button>
+      </form>
+    </div>
+    <h3>Текущие предметы</h3>
+    <table class="admin-table">
+      <thead><tr><th>Предмет</th><th>Темы</th><th>Действия</th></tr></thead>
+      <tbody id="subjectsTable"></tbody>
+    </table>
+    <div class="card" style="margin-top:20px;">
+      <h3>📊 Агрегированная статистика</h3>
+      <div id="adminStatsContent"></div>
+    </div>
+    <a href="index.html" class="btn btn-secondary" style="margin-top:20px;">← Назад</a>
+  </main>
+</div>
+<script src="js/api.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

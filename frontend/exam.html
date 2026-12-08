@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>ЭкзаменИИ — Симуляция</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+  <header><h1>🎓 ЭкзаменИИ</h1></header>
+  <main>
+    <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+    <div class="question-header">
+      <div>
+        <b id="subjectLabel">Предмет</b>
+        <div style="font-size:13px;color:#718096;">
+          Вопрос <span id="qNum">1</span> из <span id="qTotal">4</span>
+        </div>
+      </div>
+      <div>
+        <div style="font-size:12px;color:#718096;">Осталось исправлений:</div>
+        <b id="fixesLeft" style="color:#4c51bf;">2</b>
+      </div>
+      <div class="timer" id="timer">15:00</div>
+    </div>
+    <div class="question-text" id="questionText">Текст вопроса...</div>
+    <div class="options" id="optionsContainer"></div>
+    <div id="fixWarning" class="alert alert-warning hidden" style="margin-top:16px;">
+      ⚠️ Лимит исправлений исчерпан — ответ зафиксирован.
+    </div>
+    <div class="nav-buttons">
+      <button class="btn btn-secondary" id="prevBtn">← Назад</button>
+      <button class="btn btn-secondary" id="skipBtn">Пропустить</button>
+      <button class="btn" id="nextBtn">Следующий →</button>
+      <button class="btn btn-danger" id="finishBtn">Завершить</button>
+    </div>
+  </main>
+</div>
+<script src="js/api.js"></script>
+<script src="js/timer.js"></script>
+<script src="js/exam.js"></script>
+</body>
+</html>

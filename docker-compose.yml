@@ -1,0 +1,9 @@
+version: '3.8'
+services:
+  examai:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/data:/app/backend/data
+    restart: unless-stopped

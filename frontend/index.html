@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>ЭкзаменИИ — Главная</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>🎓 ЭкзаменИИ</h1>
+    <div class="user-info">
+      <span id="userEmail"></span>
+      <button class="btn btn-secondary" id="logoutBtn" style="padding:6px 12px;font-size:12px;">Выйти</button>
+    </div>
+  </header>
+  <main>
+    <div class="countdown-box hidden" id="countdownBox">
+      <div class="label">До экзамена <b id="examName"></b> осталось</div>
+      <div class="days"><span id="daysLeft">—</span> дн.</div>
+      <div class="label" id="examDateLabel"></div>
+    </div>
+
+    <h2>Настройка экзаменационной симуляции</h2>
+    <div class="card">
+      <div class="form-group">
+        <label>Предмет (FR-2)</label>
+        <select id="subjectSelect"></select>
+      </div>
+      <div class="form-group">
+        <label>Тип экзамена</label>
+        <select id="examTypeSelect">
+          <option value="exam">Экзамен (15 мин, исправлений: 2)</option>
+          <option value="zachet">Зачёт (10 мин, исправлений: 1)</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Дата экзамена (FR-8)</label>
+        <input type="date" id="examDate">
+      </div>
+      <div class="form-group">
+        <label>Источник вопросов (FR-3)</label>
+        <select id="sourceSelect">
+          <option value="topic">По теме из справочника</option>
+          <option value="file">По моему конспекту (файл)</option>
+        </select>
+      </div>
+      <div class="form-group" id="topicGroup">
+        <label>Тема для генерации</label>
+        <select id="topicSelect"></select>
+      </div>
+      <div class="form-group hidden" id="fileGroup">
+        <label>Файл конспекта</label>
+        <div class="file-upload">
+          📎 В MVP используется встроенный банк вопросов
+        </div>
+      </div>
+      <div class="alert alert-info">
+        💡 В MVP используется fallback-режим (NFR-2): встроенный банк вопросов.
+      </div>
+      <button class="btn btn-success" id="startBtn" style="width:100%;padding:14px;font-size:16px;">
+        🚀 Сгенерировать вариант и начать
+      </button>
+    </div>
+
+    <div id="historySection" class="hidden">
+      <h3>📊 История симуляций</h3>
+      <div id="historyList"></div>
+    </div>
+
+    <div id="adminBtn" class="hidden" style="margin-top:20px;">
+      <a href="admin.html" class="btn btn-secondary">⚙️ Панель администратора (FR-9)</a>
+    </div>
+  </main>
+</div>
+<script src="js/api.js"></script>
+<script src="js/countdown.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
