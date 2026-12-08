@@ -1,0 +1,9 @@
+[
+  {
+    "email": "student@edu.ru",
+    "passwordHash": "MTIzNA==",
+    "role": "student",
+    "consent": true,
+    "createdAt": "2026-11-28T16:09:52.169379"
+  }
+]

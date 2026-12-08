@@ -1,0 +1,26 @@
+[
+  {
+    "email": "student@edu.ru",
+    "date": "2026-11-28T17:02:06.956431",
+    "subject": "Базы данных и SQL",
+    "topic": "Нормализация отношений (1НФ, 2НФ, 3НФ) и индексы",
+    "exam_type": "exam",
+    "percent": 25,
+    "correct": 1,
+    "total": 4,
+    "time_spent": 13,
+    "passed": false
+  },
+  {
+    "email": "student@edu.ru",
+    "date": "2026-11-28T17:02:27.080216",
+    "subject": "Базы данных и SQL",
+    "topic": "Транзакции, уровни изоляции и ACID",
+    "exam_type": "exam",
+    "percent": 0,
+    "correct": 0,
+    "total": 4,
+    "time_spent": 9,
+    "passed": false
+  }
+]

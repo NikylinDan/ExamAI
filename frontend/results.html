@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>ЭкзаменИИ — Результаты</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+  <header><h1>🎓 ЭкзаменИИ</h1></header>
+  <main>
+    <h2>📋 Результаты симуляции</h2>
+    <div class="result-circle" id="resultCircle" style="--percent:0%">
+      <span id="resultPercent">0%</span>
+    </div>
+    <div class="stats-grid">
+      <div class="stat-box">
+        <div class="value" id="statCorrect">0</div>
+        <div class="label">Верных ответов</div>
+      </div>
+      <div class="stat-box">
+        <div class="value" id="statTime">00:00</div>
+        <div class="label">Затраченное время</div>
+      </div>
+      <div class="stat-box">
+        <div class="value" id="statStatus">—</div>
+        <div class="label">Статус</div>
+      </div>
+    </div>
+    <div class="recommendation">
+      <h4>🎯 Рекомендации ИИ (FR-7)</h4>
+      <ul id="recommendationList"></ul>
+    </div>
+    <h3>📝 Детальный разбор (FR-6)</h3>
+    <div style="margin-bottom:12px;">
+      <label class="checkbox-group">
+        <input type="checkbox" id="showOnlyErrors"> Показать только ошибки
+      </label>
+    </div>
+    <div id="errorsContainer"></div>
+    <div style="display:flex;gap:10px;margin-top:24px;flex-wrap:wrap;">
+      <a href="index.html" class="btn">← К выбору предмета</a>
+    </div>
+  </main>
+</div>
+<script src="js/api.js"></script>
+<script src="js/results.js"></script>
+</body>
+</html>
